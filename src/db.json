@@ -1,0 +1,28 @@
+{
+  "employees": [
+    {
+      "id": 1,
+      "name": "John Doe",
+      "age": 25,
+      "email": "john@example.com"
+    },
+    {
+      "id": 2,
+      "name": "Jane Smith",
+      "age": 30,
+      "email": "jane@example.com"
+    },
+    {
+      "id": 3,
+      "name": "Taylor Swift",
+      "age": 23,
+      "email": "taylor@example.com"
+    },
+    {
+      "id": 4,
+      "name": "Rose Evan",
+      "age": 25,
+      "email": "rose@example.com"
+    }
+  ]
+}
